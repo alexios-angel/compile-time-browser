@@ -33,7 +33,7 @@ import sys
 ROOT = Path(__file__).resolve().parents[2]
 MAPPING = Path(__file__).resolve().with_name("round-checks.json")
 # The team's claims journal tool (AGENT_SYNC overrides), for --owners.
-AGENT_SYNC = Path(os.environ.get("AGENT_SYNC", Path.home() / "Downloads/claude/cpp/agent-sync/agent-sync.py"))
+AGENT_SYNC = Path(os.environ.get("AGENT_SYNC", Path.home() / "Downloads/claude/cpp/browser/agent-sync/agent-sync.py"))
 TESTS = "ctcompile/test/"
 LIT_SUFFIXES = (".mlir", ".td", ".test")  # lit.cfg.py's config.suffixes
 LIT_EXCLUDED = "Inputs"  # lit.cfg.py's config.excludes
